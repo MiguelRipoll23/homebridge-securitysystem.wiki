@@ -1,4 +1,4 @@
-Use the Home app to create this automations if you have an AirPlay 2 speaker like HomePod:
+Use the Home app to create this automations if you have an AirPlay 2 speaker like HomePod at your home.
 
 **Play a warning sound when the security system is armed**
 
