@@ -1,4 +1,3 @@
-## Playing sounds (AirPlay 2)
 An AirPlay 2 speaker like HomePod is required to play sounds using HomeKit.
 
 **Play a warning sound when the security system is armed**
