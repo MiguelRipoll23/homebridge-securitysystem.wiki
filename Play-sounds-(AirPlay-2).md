@@ -1,5 +1,7 @@
 An AirPlay 2 speaker like HomePod is required to play sounds using HomeKit.
 
+Use the Home app to create this automations:
+
 **Play a warning sound when the security system is armed**
 
 Trigger: An Accessory is Controlled > Security system > Arms
