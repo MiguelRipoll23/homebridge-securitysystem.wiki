@@ -1,5 +1,3 @@
-This feature is in beta, thanks for testing.
-
 First, install `ffmpeg` using:
 
 `sudo apt update`
