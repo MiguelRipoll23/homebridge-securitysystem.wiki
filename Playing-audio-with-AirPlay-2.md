@@ -2,22 +2,20 @@
 - HomeKit hub that supports AirPlay 2.
 - HomeKit speaker like HomePod.
 
-Using the Home app, you can create these automations:
+Using the Home app, you can create automations based on events and simply add the `Play audio` action.
 
-**Play a warning sound when the security system is armed**
+**Security system is armed**
 
-Trigger: An Accessory is Controlled > Security system > Arms
+An Accessory is Controlled > Security system > Arms
 
-**Play a warning sound to disarm the security system on entry**
+**Sensor has been triggered**
 
-Trigger: An Accessory is Controlled > Siren switch > On
+An Accessory is Controlled > Siren switch > On
 
-**Play an alarm sound when security system triggers**
+**Security system triggered**
 
-Trigger: An Accessory is Controlled > Security system > Triggers
+An Accessory is Controlled > Security system > Triggers
 
-**Play a warning sound when the security system is disarmed**
+**Security system is disarmed**
 
-Trigger: An Accessory is Controlled > Security system > Disarms
-***
-Actions: HomePod/AirPlay 2 speaker > Play audio
+An Accessory is Controlled > Security system > Disarms
