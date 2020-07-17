@@ -1,6 +1,6 @@
 **Requirements:**
 - ffmpeg installed.
-- Wired/wireless speaker connected-
+- Wired/wireless speaker connected.
 
 **Installation:**
 1. Execute: `sudo apt update`
