@@ -1,4 +1,3 @@
-## Server
 After enabling this feature, you can call these endpoints:
 
 | Method | Endpoint                     | Description                                        |
