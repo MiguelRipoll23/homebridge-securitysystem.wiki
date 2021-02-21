@@ -1,8 +1,8 @@
 **Requirements:**
-- HomeKit hub that supports AirPlay 2.
-- HomeKit speaker like HomePod.
+- AirPlay 2 speaker.
+- Apple Music subscription.
 
-Using the Home app, you can create automations based on events and simply add the `Play audio` action.
+Using the Home app, you can create automations based on events and simply add the `Play Audio` action.
 
 **Security system is armed**
 
