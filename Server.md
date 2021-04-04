@@ -13,3 +13,5 @@ After enabling this feature, you can call these endpoints:
 |-----------|--------------------------------------------------|---------|
 | code      | Code used to authorize your request.             | null    |
 | delay     | Add delay to arm or trigger the security system. | false   |
+
+**Example:** http://localhost:port/home?code=1234&delay&true
