@@ -1,4 +1,4 @@
-Welcome to the homebridge-securitysystem wiki!
+Welcome to the homebridge-securitysystem Wiki!
 
 ## Frequently Asked Questions
 
