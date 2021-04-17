@@ -4,7 +4,7 @@ Welcome to the homebridge-securitysystem Wiki!
 
 ### What do `Siren Away`, `Siren Home`, `Siren Night` switches do?
 
-They trigger the security system if their mode is selected, otherwise they will fail.
+They trigger the security system if their mode is set, otherwise they will fail.
 
 ### Why not just one single `Siren` switch?
 
