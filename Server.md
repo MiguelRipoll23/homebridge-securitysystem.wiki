@@ -1,13 +1,14 @@
 After enabling this feature, you can call these endpoints:
 
-| Method | Endpoint                     | Description                                        |
-|--------|------------------------------|----------------------------------------------------|
-| GET    | /status                      | Gets current status from the security system.      |
-| GET    | /home                        | Changes current security system mode to home.      |
-| GET    | /away                        | Changes current security system mode to away.      |
-| GET    | /night                       | Changes current security system mode to night.     |
-| GET    | /off                         | Changes current security system mode to off.       |
-| GET    | /triggered                   | Changes current security system mode to triggered. |
+| Method | Endpoint                           | Description                                        |
+|--------|------------------------------------|----------------------------------------------------|
+| GET    | /status                            | Gets current status from the security system.      |
+| GET    | /home                              | Changes current security system mode to home.      |
+| GET    | /away                              | Changes current security system mode to away.      |
+| GET    | /night                             | Changes current security system mode to night.     |
+| GET    | /off                               | Changes current security system mode to off.       |
+| GET    | /triggered                         | Changes current security system mode to triggered. |
+| GET    | /triggered/arming-lock/_true_      | Enables arming lock to prevent arming.             |
 
 | Parameter | Description                                      | Default |
 |-----------|--------------------------------------------------|---------|
