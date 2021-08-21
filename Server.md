@@ -8,7 +8,9 @@ After enabling this feature, you can call these endpoints:
 | GET    | /night                             | Changes current security system mode to night.     |
 | GET    | /off                               | Changes current security system mode to off.       |
 | GET    | /triggered                         | Changes current security system mode to triggered. |
-| GET    | /arming-lock/_true_                | Enables arming lock to prevent arming.             |
+| GET    | /arming-lock/_mode_/_on_           | Enables arming lock to prevent arming.             |
+
+Note: use `global` as mode to enable or disable globally.
 
 | Parameter | Description                                      | Default |
 |-----------|--------------------------------------------------|---------|
